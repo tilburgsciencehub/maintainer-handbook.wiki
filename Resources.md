@@ -1,0 +1,17 @@
+# Useful Resources
+
+- [GitHub repository](https://github.com/tilburgsciencehub/website)
+- [Passwords and login instructions]()
+- [TSH Google Analytics Dashboard](https://datastudio.google.com/u/0/reporting/b8ead5f5-2da9-4622-923c-13ad3635bce0/page/2Fb4B?s=mb8tul8i5Pw)
+- [Jordan's InVision project (desktop)](https://projects.invisionapp.com/d/main#/console/20555097/431841652/preview)
+- [Jordan's InVision project (mobile)](https://projects.invisionapp.com/d/main#/console/20681306/434791287/preview)
+- [List of internal and external communities](https://docs.google.com/spreadsheets/d/1L-izZM-c5fxq56tmRne_e1TC9DCxdxeqzmk_98VaVWE/edit?usp=sharing)
+- [Free (and paid) illustration packages](https://ui8.net)
+- [Free illustrations](https://ui8.net)
+- [Free photographs](https://unsplash.com)
+- [Free icons](http://thenounproject.com)
+- [To find and hire awesome designers](https://dribbble.com)
+- [Great password manager for the team](http://1password.com)
+- [Time tracking app](http://clockify.me)
+- [Math typesetting (LaTeX integration) for the site](https://github.com/KaTeX/KaTeX)
+- [Screaming Frog SEO Website Spider](https://www.screamingfrog.co.uk/seo-spider/)
