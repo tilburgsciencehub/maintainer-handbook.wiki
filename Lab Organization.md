@@ -63,8 +63,6 @@ This space is yours to add to as needed.
 
 ### Time Tracking
 
-IMPORTANT:
-
 RAs keep track of the time they spend working. We suggest the use a time tracking app for that, for instance Clockify or Tyme App.
 
 RAs send us their logs (referring to the previous month) in .csv format by the first weekly check-in meeting each month, so that the Core Team can understand their time allocation.
