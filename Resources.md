@@ -1,7 +1,6 @@
 # Useful Resources
 
 - [GitHub repository](https://github.com/tilburgsciencehub/website)
-- [Passwords and login instructions]()
 - [TSH Google Analytics Dashboard](https://datastudio.google.com/u/0/reporting/b8ead5f5-2da9-4622-923c-13ad3635bce0/page/2Fb4B?s=mb8tul8i5Pw)
 - [Jordan's InVision project (desktop)](https://projects.invisionapp.com/d/main#/console/20555097/431841652/preview)
 - [Jordan's InVision project (mobile)](https://projects.invisionapp.com/d/main#/console/20681306/434791287/preview)
