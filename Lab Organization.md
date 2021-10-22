@@ -16,7 +16,7 @@ The project consists of:
 
 Each week, we schedule a quick check-in meeting with all the RAs to see how things are going. Currently, we meet each Thursday at 16:00 CET.
 
-Before the meeting, RAs prepare answering the following:
+RAs prepare for the meeting by answering the following:
 
 ```txt
 #### Who did you help this week?
