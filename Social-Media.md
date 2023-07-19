@@ -17,65 +17,57 @@ You can download Photoshop and the rest of the Adobe Creative Cloud (including A
 Requisites:
 - Make sure you have all the fonts installed. You can download them from the Google Drive Fonts folder.
 
-1. Open `social-media-templates.psd` (only square posts) or `social-post.psd` (square and rectangular ones) with Photoshop. You will be presented with 4 "Artboards". Each Artboard contains all the elements (so-called "layers") that make up a complete image (i.e, the social post).
+1. Open `social-media-template-rectangular.psd` with Photoshop. You will be presented with a social media template that will be used for the graphs of the posts. The template contains all the elements (so-called "layers") that make up a complete image (i.e, the social post).
 
-![](ps.png)
+![Schermafbeelding 2023-07-19 om 14 53 30](https://github.com/tilburgsciencehub/maintainer-handbook/assets/122876103/fe2f674a-5f9d-4577-9f5f-a6225a0b88dd)
 
-2. Press `V` to select the move tool. This tool lets you move stuff around and is the default one. On your Layers tab on the right, you should see all your Artboards and their respective layers inside of them. Collapse all Arboards so that it looks as shown:
+2. Press `V` to select the move tool. This tool lets you move stuff around and is the default one. On your Layers tab on the right, you should see all your respective layers inside of the template. 
 
-![](layers.png)
+![Schermafbeelding 2023-07-19 om 14 55 32](https://github.com/tilburgsciencehub/maintainer-handbook/assets/122876103/8da185e0-a032-41c4-a7e8-dbf489ea244b)
 
-3. Now pick one Artboard that you want to edit. Remember, each of them simply represents a different version of a social post. For instance, let's pick Artboard 4, with the title on top and a big centered image below it.
+3. Press `Z` to select the zoom tool. You can use this tool to zoom in and see the template better.
 
-4. Expand Artboard 4 in your Layers tab so that you can see what layers you'll be working on.
+4. To update the heading text, press `T` to select the horizontal type tool. Now you can click on the heading text where you want the cursor to be placed. Update the text accordingly. As you can see, the corresponding text layer is highlighted in the Layers tab on the right.
 
-![](expandlayers.png)
-
-5. Let's now focus on Artboard 4. Press `Z` to select the zoom tool. You can use this tool to zoom in and see Artboard 4 better.
-
-6. To update the heading text, press `T` to select the horizontal type tool. Now you can click on the heading text where you want the cursor to be placed. Update the text accordingly. As you can see, the corresponding text layer is highlighted in the Layers tab on the right.
-
-![](updatetext.png)
+![Schermafbeelding 2023-07-19 om 14 56 37](https://github.com/tilburgsciencehub/maintainer-handbook/assets/122876103/759eaa88-f4cc-4a98-a908-0840649c0c9a)
 
 When you're done, click on the grey background to exit the text box. Press `V` to go back to the move tool.
 
-7. Let's update the image now. Simply drag & drop the new image on top of Artboard 4. We suggest you use a `.png` with a transparent background.
+5. Let's update the image now. Simply drag & drop the new image on top of template. We suggest you use a `.png` with a transparent background.
 
-8. Now drag from any of the four square **corners** (**NOT edges!**) to resize the image, approx. the same size of the previous one laying beneath. If you don't see the resize corners, press `cmd + T` (MacOS) or `ctrl + T` (Windows) to enter the resize mode.
+6. Now drag from any of the four square **corners** (**NOT edges!**) to resize the image, approx. the same size of the previous one laying beneath. If you don't see the resize corners, press `cmd + T` (MacOS) or `ctrl + T` (Windows) to enter the resize mode.
 
-![](newimg.png)
+![Schermafbeelding 2023-07-19 om 14 58 09](https://github.com/tilburgsciencehub/maintainer-handbook/assets/122876103/d4a4c9ca-bb98-4f31-9d40-3c5c8b0d45fe)
 
-9. Once you're happy about the size, it's time to move the image and center it. Using the move tool, simply move it so that it "snaps" to one of the guide lines. Press `Enter` to save your edits and exit the resize tool, or press `Esc` to exit the resize tool without saving.
+7. Once you're happy about the size, it's time to move the image and center it. Using the move tool, simply move it so that it "snaps" to one of the guide lines. Press `Enter` to save your edits and exit the resize tool, or press `Esc` to exit the resize tool without saving.
 
-10. You should now get rid of the previous underlying image, which you have replaced with the new one. To do so, simply identify its corresponding layer(s) **or folder of layers** in the Layers tab. In this example, it's the "DOI" folder in Artboard 4.
+8. You should now get rid of the previous underlying image, which you have replaced with the new one. To do so, simply identify its corresponding layer(s) **or folder of layers** in the Layers tab. 
 
-11. Click on the "eye" on the left of the corresponding layer or folder to hide it (or show it again).
+9. Click on the "eye" on the left of the corresponding layer or folder to hide it (or show it again).
 
-![](hide.png)
+![Schermafbeelding 2023-07-19 om 14 59 52](https://github.com/tilburgsciencehub/maintainer-handbook/assets/122876103/9177e515-aa3b-47d7-ba72-f861193ea77c)
 
-12. You're done, congrats! You now need to export this as a `.png` file for social media. Press `cmd + option + shift + W` (MacOS) or `ctrl + alt + shift + W` (Windows) to open the "Export As" window. Alternatively, go to File > Export > Export As.
+10. You're done, congrats! You now need to export this as a `.png` file for social media. Press `cmd + option + shift + W` (MacOS) or `ctrl + alt + shift + W` (Windows) to open the "Export As" window. Alternatively, go to File > Export > Export As.
 
-13. Select only Artboard 4 on the right - you won't need to export the other ones you haven't touched. Select the following options:
+11. Select the following options:
    - Format: **PNG**
    - Transparency: **checked**
    - Smaller File (8-bit): **unchecked**
    - Color Space > Convert to sRGB: **checked**
    - Color Space > Embed Color Profile: **checked**
 
-![](export.png)
+![Schermafbeelding 2023-07-19 om 15 02 23](https://github.com/tilburgsciencehub/maintainer-handbook/assets/122876103/21e723a6-e29b-4f57-bd98-ea99022a5c40)
 
-For better results, keep an appropriate image size around 2000px per side.
+12. Click "Export" and choose your destination folder. You're done!
 
-14. Click "Export" and choose your destination folder. You're done!
-
-15. Now, quit Photoshop **WITHOUT SAVING**. We strongly suggest you to save only to `.png` version of your Artboard, and not to save the whole `.psd` document, so that next time it will look the same and you won't risk damaging anything if you mess up!
+13. Now, quit Photoshop **WITHOUT SAVING**. We strongly suggest you to save only to `.png` version of your template, and not to save the whole `.psd` document, so that next time it will look the same and you won't risk damaging anything if you mess up!
 
 ### PowerPoint
 
 Requisites:
 - Make sure you have all the fonts installed. You can download them from the Google Drive Fonts folder.
 
-1. Open `social-media-template.pptx` with Microsoft PowerPoint **offline**, local version. Do **NOT** use Google Slides to open it.
+1. Open `social-media-template-rectangular.pptx` with Microsoft PowerPoint **offline**, local version. Do **NOT** use Google Slides to open it.
 2. Update the heading (max. 2 lines). Do **NOT** change any formatting option.
 3. Place an image (preferably a `.png` with transparent background).
 4. Center the image.
