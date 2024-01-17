@@ -1,6 +1,6 @@
 # Managing Social Media
 
-We are currently active on three social media platforms: [LinkedIn](http://linkedin.com/company/tilburgsciencehub/), [Twitter](http://twitter.com/tilburgscience), and [YouTube](https://www.youtube.com/channel/UC0zcKJR8PdXxz0_2LKc0kVQ).
+We are currently active on three social media platforms: [LinkedIn](http://linkedin.com/company/tilburgsciencehub/), [Twitter](http://twitter.com/tilburgscience), [Instagram](https://www.instagram.com/tilburgsciencehub?igsh=MWRtbDBhdXRuMjZkdQ==) and [YouTube](https://www.youtube.com/channel/UC0zcKJR8PdXxz0_2LKc0kVQ).
 
 ## How to use the Social Media Templates
 
